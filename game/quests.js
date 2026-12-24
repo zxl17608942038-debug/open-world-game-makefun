@@ -12,7 +12,7 @@
   var QUESTS = [
     {
       title: 'A Letter for the Keeper',
-      text: 'Elder Mara is waiting by the Harbor Town plaza. Go and hear her out.',
+      text: 'Elder Mara waits by the Harbor Town plaza. Go and hear her out.',
       type: 'visit', x: 950, y: 2520, radius: 90, reward: 10,
       doneText: 'Mara presses a sealed letter into your hand. “For the lighthouse keeper — before the storm season.”'
     },
@@ -24,7 +24,7 @@
     },
     {
       title: 'Five Sun Crystals',
-      text: 'Collect 5 glowing sun crystals scattered across the vale. The buggy makes it quicker — press E beside it.',
+      text: 'Collect 5 sun crystals across the vale. The buggy (E) is quicker.',
       type: 'collect', need: 5, reward: 60,
       doneText: 'Five crystals hum warm in your pack. The shrine is calling.'
     },
@@ -36,7 +36,7 @@
     },
     {
       title: 'Water of Sunspire',
-      text: 'Cross the vale to Sunspire Oasis and fill the shrine flask at the spring.',
+      text: 'Cross the vale to Sunspire Oasis and fill the shrine flask.',
       type: 'visit', x: 4080, y: 2520, radius: 150, reward: 80,
       doneText: 'The flask fills with water that sparkles like morning. One last road: home.'
     },

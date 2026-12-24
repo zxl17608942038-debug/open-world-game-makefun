@@ -87,8 +87,8 @@
       game.player.angle = Math.PI;
       game.player.walkPhase = 0.6;
       place(game, 548, 3036);
-      game.camera.x = 150;
-      game.camera.y = 2680;
+      game.camera.x = 90;
+      game.camera.y = 2600;
     }
   };
 

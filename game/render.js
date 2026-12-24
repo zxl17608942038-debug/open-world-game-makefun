@@ -484,7 +484,7 @@
     if (dark > 0.22) {
       var a = game.time * 0.55;
       var grad = ctx.createRadialGradient(x, y - 168, 10, x, y - 168, 460);
-      grad.addColorStop(0, 'rgba(255,244,180,' + 0.5 * dark + ')');
+      grad.addColorStop(0, 'rgba(255,244,180,' + 0.62 * dark + ')');
       grad.addColorStop(1, 'rgba(255,244,180,0)');
       ctx.fillStyle = grad;
       [a, a + Math.PI].forEach(function (ang) {
